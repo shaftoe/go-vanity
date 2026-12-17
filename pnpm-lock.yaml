@@ -176,7 +176,7 @@ importers:
         specifier: ^5
         version: 5.9.3
       vitest:
-        specifier: ^2
+        specifier: ^2.1.9
         version: 2.1.9(@types/node@22.20.4)
 
 packages:
